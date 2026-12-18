@@ -1,0 +1,9 @@
+input rows: 31094
+kept verses: 31093
+dropped: {'empty_or_too_short': 1}
+books: 66
+split (verses): test=2721, val=2474, train=25898
+split (books): val=['1TI', 'EXO', 'LUK'], test=['GEN', 'MAT', 'SNG']
+verse length chars: min=10 median=107 max=472
+non-ASCII characters (check for stray or inconsistent forms):
+  ɛ(U+025B):247390  ä(U+00E4):138951  ̱(U+0331):136831  ɔ(U+0254):80200  ö(U+00F6):38766  ŋ(U+014B):35483  ë(U+00EB):32981  ɣ(U+0263):20640  ̈(U+0308):8177  “(U+201C):7037  ”(U+201D):6152  Ɛ(U+0190):4634  Ɣ(U+0194):2718  Ä(U+00C4):1507  ‘(U+2018):1359  ’(U+2019):1329  Ŋ(U+014A):265  Ɔ(U+0186):152  Ë(U+00CB):50  Ö(U+00D6):34  ṉ(U+1E49):2  ḵ(U+1E35):1

@@ -1,0 +1,12 @@
+nuer_0026
+  English: Happy Birthday to you!
+  Nuer   : A lɔcdu tɛth kɛ Cäŋ däpä du!
+nuer_0026
+  English: You live in a zoo!
+  Nuer   : Ji̱n cieŋi̱ gua̱th leyni̱!
+nuer_0026
+  English: You look like a monkey
+  Nuer   : Ce̱tdi̱ ni kɛ gɔɔk!
+nuer_0026
+  English: And you smell like one too!
+  Nuer   : Ŋuänyi̱ cetni̱ kɛ kɛl bä!

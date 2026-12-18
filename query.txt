@@ -1,0 +1,4 @@
+select m.conversation_id, m.role, m.text, m.created_at
+from messages m join profiles p on p.id = m.user_id
+where p.training_consent = true and m.image_path is null
+order by m.conversation_id, m.created_at;

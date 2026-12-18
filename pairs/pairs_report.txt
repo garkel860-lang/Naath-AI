@@ -1,0 +1,37 @@
+records read: 1178  (content types: {'dialogue': 35, 'sentence_examples': 75, 'grammar_rule': 41, 'vocabulary': 32, 'sentence_paradigm': 973, 'phonetic_guide': 6, 'cultural_grammar_note': 16})
+pairs written: train=4048 val=220 test=229
+exact duplicate pairs removed: 3
+train pairs removed as leaks (same Nuer or English as val/test): 679
+groups: dialogue: 50 groups by record, largest 41 pairs; sentence_bank: 74 groups by record, largest 15 pairs; word: 32 groups by record, largest 16 pairs; paradigm: 973 groups by record, largest 14 pairs
+  train: before balancing {'dialogue': 484, 'sentence_bank': 131, 'word': 433, 'paradigm': 9683} -> written {'paradigm': 3000, 'dialogue': 484, 'sentence_bank': 131, 'word': 433}
+  val: before balancing {'dialogue': 30, 'sentence_bank': 8, 'word': 32, 'paradigm': 584} -> written {'paradigm': 150, 'word': 32, 'sentence_bank': 8, 'dialogue': 30}
+  test: before balancing {'dialogue': 37, 'sentence_bank': 10, 'word': 32, 'paradigm': 577} -> written {'paradigm': 150, 'word': 32, 'dialogue': 37, 'sentence_bank': 10}
+NOTE paradigm: its 7 categories are too few/large to hold out whole (largest has 6376 pairs), so groups are single records instead. Test sentences are NEW records, but their grammar category may also appear in train. Use --paradigm-group category to force strict category holdout.
+dialogues re-paired from an English block + Nuer block: 1 (nuer_0026) -> please read repaired_pairs_check.txt
+lines not understood: 304  (by content type: {'sentence_examples': 2, 'grammar_rule': 199, 'phonetic_guide': 71, 'cultural_grammar_note': 32}) -> full list in unparsed_lines.txt
+  records with most unparsed lines: nuer_1161 (grammar_rule) x31, nuer_1148 (phonetic_guide) x22, nuer_1158 (grammar_rule) x20, nuer_1152 (phonetic_guide) x13, nuer_1157 (grammar_rule) x13, nuer_0137 (grammar_rule) x12, nuer_1147 (phonetic_guide) x11, nuer_1154 (grammar_rule) x10, nuer_1149 (phonetic_guide) x9, nuer_1150 (phonetic_guide) x9
+  nuer_0080 (sentence_examples): 1. CATTLE & HERDING (core to daily Nuer life — likely rich, useful vocabulary here)
+  nuer_0109 (sentence_examples): 1. SHORT PROVERB-STYLE / WISDOM SENTENCES
+  nuer_0111 (grammar_rule): I am 10 years old - Ɣän ta̱a̱ kɛ run wäl, Ɣän ta̱a̱ run wäl Am I 10 years old? - Ɣän ta̱a̱
+  nuer_0111 (grammar_rule): you are 10 years old – Ji̱n ti̱i̱ kɛ run wäl, Ji̱n ti̱i̱ run wäl you are not 10 years old 
+  nuer_0111 (grammar_rule): It/she/he is 10 years old – Jɛn tëë run wäl, Jɛn tëkɛ run wäl. Is he/she/it 10 years - Jɛn
+  nuer_0112 (grammar_rule): You (plural) are 10 years old – Yiɛn tee yiɛn kɛ run wäl, Yiɛn ta̱yɛ kɛ run wäli̱ You (plu
+  nuer_0112 (grammar_rule): We (exclusive) are 10 years old – Kɔn tee nɛy kɛ run wäli̱, Kɔn ta̱kɔ kɛ run wäli̱ Are we 
+  nuer_0113 (grammar_rule): We (Inclusive) are 10 years old - Kɔn te kɔn kɛ run wäli̱, Kɔn ta̱nɛ kɛ run wäli̱. We (Inc
+  nuer_0113 (grammar_rule): They are 10 years old – Kɛn tee kɛn kɛ run wäli̱, Kɛn tekɛ kɛ run wäli̱ They are 10 not ye
+  nuer_0114 (grammar_rule): The word wäl change to wäli̱, it is because when pronoun or noun is plural the adjective d
+  nuer_0114 (grammar_rule): We can also use the same flow of telling age when talking about being sick. I am sick - ɣä
+  nuer_0115 (grammar_rule): at home, at work, at school, at church.
+  nuer_0115 (grammar_rule): I am at home - ɣän ta̱a̱ cieŋ he is at home - Jɛn tëë cieŋ. you Ji̱n ti̱i̱ Jɛn cieŋ Note: 
+  nuer_0115 (grammar_rule): lion is in the forest - lony tëë rɛy ruɔ̱ɔ̱p. lion are in the forest - lony tekɛ rɛy ruɔ̱ɔ
+  nuer_0115 (grammar_rule): I have 2 cows - ta̱a̱ ɣɔ̱k da̱ŋ rɛw. They have 5 cows - tekɛ kɛ ɣɔ̱k dhieec. Note: When co
+  nuer_0115 (grammar_rule): In Nuer Grammar milk, water, money are described in sentences as plural This is milk - ti̱
+  nuer_0116 (grammar_rule): I am your assistant in the Nuer language - Ɛ ɣän luääkdu kɛ thok nath Which path shall we 
+  nuer_0116 (grammar_rule): When sentence/s meet the following structure: noun/subject + verb to be + noun. It should 
+  nuer_0116 (grammar_rule): For example
+  nuer_0116 (grammar_rule): I am a teacher – Ɛ ɣän ŋi̱i̱c. Am I a teacher? – Ɛ ɣän ŋi̱i̱c? I am not a teacher - /Ciɛ ɣ
+  nuer_0116 (grammar_rule): You are a teacher – Ɛ ji̱n ŋi̱i̱c. Are you a teacher? - Ɛ ji̱n ŋi̱i̱c?, ( ɛ ji̱n ŋi̱i̱c) Y
+  nuer_0117 (grammar_rule): It/she/he is a teacher – (Jɛn ɛ ŋi̱i̱c) or (Ɛ ŋi̱i̱c), or (Ɛ jɛn ŋi̱i̱c). Is it/he/she a t
+  nuer_0117 (grammar_rule): you are teachers – kɛ yiɛn ŋieec You are not teachers - /Ci̱kɛ yiɛn ŋieec? Are you not tea
+  nuer_0117 (grammar_rule): we (inclusive) are teachers – kɛ kɔn ŋieec, We (inclusive) are not teachers - /ci̱kɛ kɔn ŋ
+  nuer_0117 (grammar_rule): we (exclusive) are teachers – kɛ kɔn ŋieec We (exclusive) are not teachers - /ci̱kɛ kɔn ŋi
