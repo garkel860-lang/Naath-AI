@@ -290,7 +290,16 @@ app.post("/image", requireUser, async (req, res) => {
     }
 });
 
+// Public: only says the server is alive (use this for UptimeRobot)
 app.get("/health", (_req, res) => {
+    res.json({ ok: true });
+});
+
+// Private: the detailed version, only for you
+app.get("/status", (req, res) => {
+    if (!process.env.STATUS_KEY || req.query.key !== process.env.STATUS_KEY) {
+        return res.status(404).end();
+    }
     res.json({
         ok: true,
         model: DEFAULT_MODEL,
